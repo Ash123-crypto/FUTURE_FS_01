@@ -1,16 +1,84 @@
-# React + Vite
+# Ashvanth Suresh – Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive personal portfolio website built using React and Vite to showcase my technical skills, academic projects, achievements, and professional experience.
 
-Currently, two official plugins are available:
+## 🌐 Live Website
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[Visit My Portfolio](https://future-fs-01-rosy.vercel.app/)
 
-## React Compiler
+## 👨‍💻 About Me
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+I am Ashvanth Suresh, a third-year B.Tech Computer Science and Engineering student at VELS Institute of Science, Technology and Advanced Studies (VISTAS), Chennai.
 
-## Expanding the ESLint configuration
+I am interested in software development, Artificial Intelligence, Machine Learning, and Internet of Things (IoT).
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Features
+
+- Responsive portfolio design
+- Professional introduction and About section
+- Technical skills showcase
+- Academic and personal project details
+- Experience and achievements section
+- Downloadable resume
+- Contact form with email notifications
+- Social and professional profile links
+
+## 🛠️ Technologies Used
+
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- EmailJS
+- Git and GitHub
+- Vercel
+
+## 📂 Portfolio Sections
+
+1. Home
+2. About
+3. Skills
+4. Projects
+5. Experience and Achievements
+6. Contact
+
+## 🚀 Run Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Ash123-crypto/FUTURE_FS_01.git
+```
+
+Navigate to the project folder:
+
+```bash
+cd FUTURE_FS_01
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## 📬 Contact
+
+- **Email:** asvanthsuresh@gmail.com
+- **GitHub:** [Ash123-crypto](https://github.com/Ash123-crypto)
+- **LinkedIn:** [Ashvanth Suresh](https://www.linkedin.com/in/ashvanth-suresh-09066b32a/)
+
+## 📌 Internship
+
+Developed as part of the **Future Interns – Full Stack Web Development Internship**, Task 1: Personal Professional Portfolio Website.
+
+---
+
+© 2026 Ashvanth Suresh. All Rights Reserved.
